@@ -1,50 +1,58 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Local Music Player Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Web-First Design
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+Every feature must prioritize web standards and browser compatibility. The application must work seamlessly across modern browsers without requiring plugins or external software.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### II. API-Driven Architecture
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+The application must use a client-server model with RESTful APIs for data communication. All dynamic content must be loaded asynchronously to ensure a responsive user experience.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. Interactive User Interface
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+The UI must support dynamic updates, user interactions, and real-time feedback. Use modern web technologies like JavaScript frameworks for interactivity.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### IV. Data Persistence
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+User data, playlists, and preferences must be stored persistently. Implement basic CRUD operations for music library management.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### V. Security Basics
+
+Implement fundamental security measures including input validation, secure API endpoints, and protection against common web vulnerabilities.
+
+## Additional Constraints
+
+### Technology Stack
+
+- Frontend: HTML5, CSS3, JavaScript (ES6+)
+- Backend: Node.js or similar server-side technology
+- Database: SQLite or similar lightweight database for local storage
+- No external dependencies unless absolutely necessary
+
+### Performance Standards
+
+- Page load time under 3 seconds
+- Smooth playback without buffering delays
+- Minimal resource usage for local operation
+
+## Development Workflow
+
+### Code Quality
+
+- Use semantic HTML and accessible design
+- Follow consistent coding standards
+- Implement basic error handling and logging
+
+### Testing Requirements
+
+- Manual testing for core functionality
+- Basic validation of user flows
+- Cross-browser compatibility checks
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Constitution supersedes all other practices. Amendments require documentation and justification. All development must align with these principles to maintain a functional, dynamic web application.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0 | **Ratified**: 2025-10-04 | **Last Amended**: 2025-10-04
